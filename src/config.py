@@ -114,4 +114,5 @@ config = {
     "line_width": 4,
     "min_label_characters": 3,
     "destination_max_characters": 8,
+    "rotation": 0
 }

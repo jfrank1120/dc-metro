@@ -40,6 +40,7 @@ class TrainBoard:
     def __init__(self, get_new_data):
         self.get_new_data = get_new_data
         self.display = Matrix().display
+        self.display.rotation = config['rotation']
         self.parent_group = displayio.Group(scale=1, x=0, y=3)
 
         self.heading_label = Label(config["font"], anchor_point=(0, 0))
